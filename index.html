@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wynik MES w AR</title>
+<title>Projekt 29 — Belka utwierdzona obustronnie</title>
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 <style>
   body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
@@ -26,18 +26,17 @@
 </head>
 <body>
 <header>
-  <!-- E: wpisz własny tytuł i swoje imię i nazwisko -->
-  <h1>Belka_185289</h1>
-  <p>Pola Kłusek · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
+  <h1>Projekt 29 — Belka utwierdzona obustronnie</h1>
+  <p>Pola Klusek · Album 185289 · Laboratorium VR/AR</p>
 </header>
 <main>
 
-  <h2>Model 1 — naprężenia</h2>
-  <!-- C: src = wynik_02.glb;  F: zmień na wynik_03_scena.glb -->
+  <h2>Model 1 — naprężenia / scena</h2>
+  <!-- Na 3,0–3,5 użyj src="zal.glb"; na 4,0+ zmień na src="zal_scena.glb" -->
   <model-viewer
-    src="wynik_03.glb"
-    ios-src="wynik_02.usdz"
-    alt="Belka wspornikowa z mapą naprężeń von Misesa"
+    src="zal.glb"
+    ios-src="projekt_29.usdz"
+    alt="Belka utwierdzona obustronnie z mapą naprężeń von Misesa"
     ar
     ar-modes="scene-viewer quick-look webxr"
     ar-scale="fixed"
@@ -47,33 +46,31 @@
     camera-orbit="35deg 70deg auto">
     <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
 
-  
-    <button class="hotspot" slot="hotspot-max" data-position="0.002 0.010 -0.005" data-normal="0 1 0">
-      <div class="hotspot-label">Maks. 288 MPa</div>
+    <!-- Na 5,0 podmień data-position na "x z -y" z Blendera (czerwony wierzchołek) -->
+    <button class="hotspot" slot="hotspot-max" data-position="0 0.012 0" data-normal="0 1 0">
+      <div class="hotspot-label">Maks. 187 MPa</div>
     </button>
-   
   </model-viewer>
 
-  <div class="legend"><img src="legenda.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
+  <div class="legend"><img src="legenda_29.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
 
-  <!-- E: napisz dwa-trzy zdania własnymi słowami -->
   <div class="info">
-    <b>Co oglądasz:</b> Belka wspornikowa (ok. 100 × 10 × 10 mm, po przeskalowaniu 0,1 × 0,01 × 0,01 m), utwierdzona na jednym końcu i obciążona siłą na drugim. Kolory pokazują rozkład naprężeń z MES — czerwień to maksimum naprężeń.
+    <b>Co oglądasz:</b> Belka utwierdzona obustronnie (L = 180 mm, B = 10 mm, H = 12 mm; po skali 0,001: 0,18 × 0,01 × 0,012 m), stal S235, obciążenie F = 2000 N na środku rozpiętości (pas L/10 na górze).
   </div>
   <div class="info">
-    <b>Gdzie jest maksimum i dlaczego:</b> Na krawędziach belki i na górze- tam gdzie największe naprężenia.
+    <b>Gdzie jest maksimum i dlaczego:</b> Maksimum 187 MPa występuje w strefach utwierdzenia (na skrajnych włóknach / czerwony wierzchołek), gdzie największy jest moment gnący i efekt utwierdzenia; belka pozostaje w zakresie sprężystym.
   </div>
 
-  <h2>Model 2 — animacja ugięcia (przemieszczenia ×10)</h2>
-  <!-- G: wgraj wynik_04_animacja.glb; do tego czasu to pole jest puste -->
+  <h2>Model 2 — animacja ugięcia (przemieszczenia ×100)</h2>
   <model-viewer
-    src="wynik_04_animacja.glb"
-    alt="Animacja ugięcia belki wspornikowej"
+    src="zal_animacja.glb"
+    alt="Animacja ugięcia belki"
     ar
     ar-modes="scene-viewer webxr quick-look"
     ar-scale="fixed"
     camera-controls
     autoplay
+    loop
     shadow-intensity="1"
     camera-orbit="0deg 80deg auto">
     <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
